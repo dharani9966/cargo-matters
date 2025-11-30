@@ -1,0 +1,57 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    height: 100vh;
+    background: url("difference-between-cargo-and-shipment.webp") no-repeat center/cover;
+    backdrop-filter: blur(6px);
+}
+
+.title {
+    text-align: center;
+    margin-top: 30px;
+    color: rgb(22, 20, 20);
+    font-size: 32px;
+    font-family: 'Pacifico', cursive;
+}
+
+.about-section {
+    position: absolute;
+    top: 150px;
+    left: 50px;
+    width: 35%;
+    background: rgba(217, 217, 217, 0.1);
+    backdrop-filter: blur(4px);
+    padding: 20px;
+    border-radius: 10px;
+    color: rgb(27, 25, 25);
+    line-height: 1.5;
+}
+
+.ship-image {
+    position: absolute;
+    top: 150px;
+    right: 50px;
+    width: 450px;
+    border-radius: 10px;
+    
+}
+
+.learn-btn {
+    position: relative;
+    padding: 12px 28px;
+    background: rgba(255,255,255,0.8);
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+    text-decoration: none;
+    color: black;
+    display: inline-block;
+}
+
+.learn-btn:hover {
+    background: rgba(255,255,255,1);
+    transform: scale(1.05);
+}
